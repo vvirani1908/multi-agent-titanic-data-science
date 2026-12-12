@@ -26,10 +26,6 @@ Artifacts are written to `outputs/`:
 - `profile.json` — data-quality profile
 - `run_summary.md` — human-readable report
 
-## Suggested video walkthrough
-
-Use `VIDEO_SCRIPT.md` as a 3–5 minute explanation script. The key demonstration is that the hold-out set is split before model development and is evaluated exactly once at the end.
-
 ## Project structure
 
 ```text
