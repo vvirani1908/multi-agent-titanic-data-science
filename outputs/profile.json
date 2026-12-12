@@ -1,0 +1,44 @@
+{
+  "source": "seaborn titanic dataset",
+  "rows": 891,
+  "columns": [
+    "survived",
+    "pclass",
+    "sex",
+    "age",
+    "sibsp",
+    "parch",
+    "fare",
+    "embarked",
+    "class",
+    "who",
+    "adult_male",
+    "deck",
+    "embark_town",
+    "alive",
+    "alone"
+  ],
+  "target": "survived",
+  "missing_by_column": {
+    "survived": 0,
+    "pclass": 0,
+    "sex": 0,
+    "age": 177,
+    "sibsp": 0,
+    "parch": 0,
+    "fare": 0,
+    "embarked": 2,
+    "class": 0,
+    "who": 0,
+    "adult_male": 0,
+    "deck": 688,
+    "embark_town": 2,
+    "alive": 0,
+    "alone": 0
+  },
+  "duplicate_rows": 107,
+  "target_counts": {
+    "0": 549,
+    "1": 342
+  }
+}
