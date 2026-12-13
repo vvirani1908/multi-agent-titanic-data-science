@@ -2,6 +2,10 @@
 
 This project satisfies the assignment by running a complete, leakage-safe classification workflow through specialized data-science agents.
 
+## Demo video
+
+[Watch the project explanation](https://youtu.be/aqMxDFif1B4)
+
 ## What it does
 
 - Loads Titanic data from Seaborn when available, with a deterministic local fallback.
